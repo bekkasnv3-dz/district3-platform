@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>District 3 - Relizane | تسجيل الدخول</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface": "#1b1b1d",
+            "tertiary-container": "#282b2d",
+            "primary": "#04162e",
+            "on-background": "#1b1b1d",
+            "on-primary-fixed-variant": "#374762",
+            "surface-container-high": "#e9e7ea",
+            "on-secondary-container": "#006e6e",
+            "primary-fixed-dim": "#b6c7e7",
+            "error-container": "#ffdad6",
+            "surface-tint": "#4f5f7b",
+            "on-tertiary-container": "#8f9294",
+            "surface-container-highest": "#e4e2e4",
+            "on-tertiary-fixed-variant": "#444749",
+            "secondary-fixed": "#93f2f2",
+            "on-secondary-fixed-variant": "#004f4f",
+            "inverse-primary": "#b6c7e7",
+            "tertiary": "#131718",
+            "surface-container": "#efedf0",
+            "error": "#ba1a1a",
+            "inverse-surface": "#303032",
+            "on-surface-variant": "#44474d",
+            "tertiary-fixed": "#e0e3e5",
+            "tertiary-fixed-dim": "#c4c7c9",
+            "primary-fixed": "#d5e3ff",
+            "surface-container-low": "#f5f3f5",
+            "inverse-on-surface": "#f2f0f2",
+            "on-primary": "#ffffff",
+            "surface-variant": "#e4e2e4",
+            "surface": "#fbf9fb",
+            "on-tertiary-fixed": "#191c1e",
+            "on-secondary": "#ffffff",
+            "primary-container": "#1a2b44",
+            "secondary-container": "#90efef",
+            "outline-variant": "#c5c6ce",
+            "background": "#fbf9fb",
+            "on-primary-container": "#8292b0",
+            "secondary": "#006a6a",
+            "surface-container-lowest": "#ffffff",
+            "surface-bright": "#fbf9fb",
+            "on-primary-fixed": "#091c34",
+            "on-tertiary": "#ffffff",
+            "on-error": "#ffffff",
+            "secondary-fixed-dim": "#76d6d5",
+            "on-error-container": "#93000a",
+            "surface-dim": "#dbd9dc",
+            "on-secondary-fixed": "#002020",
+            "outline": "#75777e"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "xs": "4px",
+            "xl": "40px",
+            "container-max": "1280px",
+            "sm": "8px",
+            "lg": "24px",
+            "base": "4px",
+            "md": "16px",
+            "gutter": "20px"
+          },
+          "fontFamily": {
+            "body-lg": ["IBM Plex Sans Arabic"],
+            "headline-md": ["IBM Plex Sans Arabic"],
+            "body-md": ["IBM Plex Sans Arabic"],
+            "headline-sm": ["IBM Plex Sans Arabic"],
+            "body-sm": ["IBM Plex Sans Arabic"],
+            "label-sm": ["IBM Plex Sans Arabic"],
+            "label-bold": ["IBM Plex Sans Arabic"],
+            "display-lg": ["IBM Plex Sans Arabic"]
+          },
+          "fontSize": {
+            "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+            "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+            "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+            "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+            "body-sm": ["14px", {"lineHeight": "20px", "fontWeight": "400"}],
+            "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+            "label-bold": ["13px", {"lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600"}],
+            "display-lg": ["36px", {"lineHeight": "48px", "fontWeight": "700"}]
+          }
+        },
+      },
+    }
+</script>
+<style>
+    body { font-family: 'IBM Plex Sans Arabic', sans-serif; }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      min-height: max(884px, 100dvh);
+    }
+</style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+
+<header class="fixed top-0 w-full bg-surface border-b border-outline-variant z-50">
+<div class="flex justify-between items-center w-full px-lg py-sm max-w-container-max mx-auto">
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary text-headline-md">account_balance</span>
+<h1 class="text-headline-md font-headline-md font-bold text-primary">District 3 - Relizane</h1>
+</div>
+<div class="flex items-center gap-sm">
+<span class="text-label-bold text-on-surface-variant">الجمهورية الجزائرية الديمقراطية الشعبية</span>
+</div>
+</div>
+</header>
+
+<main class="flex-grow flex items-center justify-center pt-xl pb-xl px-md mt-16">
+<div class="w-full max-w-container-max grid grid-cols-1 lg:grid-cols-12 gap-lg items-center">
+<!-- Right Side: Login Panel -->
+<div class="lg:col-span-5 order-2 lg:order-1">
+<div class="bg-surface-container-lowest p-xl rounded-xl border border-outline-variant shadow-sm">
+<div class="flex flex-col items-center mb-lg">
+<div class="relative mb-md">
+<div class="w-24 h-24 rounded-full overflow-hidden border-2 border-secondary p-xs">
+<img alt="Inspector Profile" class="w-full h-full object-cover rounded-full" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL9DUxbRG_dosLm7sC16oRh1izM431DCr5uZ7HjKpEPP_YEG_8A0K5zlzMgRJxVmqjDCw2e4QsHZLZRtFI6WjT4sTB21OeWYu3apc7B2CF4roYpxt0_yAclou1s4ga9HvDix1qRv2YLr4uqmTWKvBisqENbgsQSPC-k5_lIIzF8TvOoJO2INehFhLMxTfzny9cARKAoBg48CEg5N7GU7BDCPmwLvQQ3pvimsl768IMggNtThPSLg9pEoj88ItlfE8FV3fXdTPfvrKj"/>
+</div>
+<div class="absolute bottom-0 right-0 bg-secondary text-on-secondary rounded-full p-1 border-2 border-surface">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<h2 class="text-headline-sm font-headline-sm text-primary text-center">أهلاً بك السيد المفتش بكة الجيلالي في قلب النظام الرقمي</h2>
+<p class="text-body-sm text-on-surface-variant mt-xs">يرجى تأكيد هويتك للوصول إلى لوحة التحكم</p>
+</div>
+
+<form id="loginForm" class="space-y-md">
+<div>
+<label class="block text-label-bold text-primary mb-xs">البريد الإلكتروني المهني</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-md top-1/2 -translate-y-1/2 text-outline">mail</span>
+<input id="loginEmail" class="w-full pr-xl pl-md py-md bg-surface border border-outline-variant rounded-lg focus:ring-1 focus:ring-primary focus:border-primary outline-none text-body-md transition-all" placeholder="inspector.bekka@district3.dz" type="email"/>
+</div>
+</div>
+<div>
+<label class="block text-label-bold text-primary mb-xs">كلمة المرور</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute right-md top-1/2 -translate-y-1/2 text-outline">lock</span>
+<input id="loginPassword" class="w-full pr-xl pl-md py-md bg-surface border border-outline-variant rounded-lg focus:ring-1 focus:ring-primary focus:border-primary outline-none text-body-md transition-all" placeholder="••••••••" type="password"/>
+<span id="togglePassword" class="material-symbols-outlined absolute left-md top-1/2 -translate-y-1/2 text-outline cursor-pointer">visibility</span>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<label class="flex items-center gap-xs cursor-pointer">
+<input class="w-4 h-4 rounded border-outline-variant text-secondary focus:ring-secondary" type="checkbox"/>
+<span class="text-label-sm text-on-surface-variant">تذكرني على هذا الجهاز</span>
+</label>
+<a class="text-label-sm text-secondary font-bold hover:underline" href="#">نسيت كلمة المرور؟</a>
+</div>
+<button id="loginBtn" type="submit" class="w-full bg-secondary text-on-secondary font-headline-sm py-md rounded-lg hover:bg-on-secondary-fixed-variant transition-colors shadow-sm mt-md flex items-center justify-center gap-sm">
+<span>تسجيل الدخول</span>
+<span class="material-symbols-outlined">login</span>
+</button>
+</form>
+</div>
+</div>
+
+<!-- Left Side: Visual Context & Duties -->
+<div class="lg:col-span-7 order-1 lg:order-2">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-md">
+<div class="md:col-span-2 bg-primary-container p-lg rounded-xl text-on-primary-container relative overflow-hidden h-64 flex flex-col justify-end">
+<div class="absolute top-0 right-0 p-lg">
+<span class="material-symbols-outlined text-display-lg opacity-20" style="font-variation-settings: 'FILL' 1;">school</span>
+</div>
+<div class="relative z-10">
+<h3 class="text-display-lg font-display-lg text-primary-fixed mb-xs">نظام تسيير المقاطعة 3</h3>
+<p class="text-body-lg text-on-primary-container max-w-lg">التحول الرقمي في خدمة التفتيش التربوي لولاية غليزان. دقة في البيانات، سرعة في المتابعة.</p>
+</div>
+<div class="absolute -bottom-12 -left-12 w-64 h-64 bg-secondary opacity-10 rounded-full blur-3xl"></div>
+</div>
+<div class="bg-surface-container-high p-md rounded-xl border border-outline-variant hover:border-secondary transition-all cursor-pointer group">
+<div class="flex items-center gap-md">
+<div class="bg-secondary-container p-sm rounded-lg group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-secondary-container">dashboard</span>
+</div>
+<div>
+<h4 class="text-headline-sm font-headline-sm text-primary">ملخص المقاطعة</h4>
+<p class="text-body-sm text-on-surface-variant">عرض عام للمؤسسات التربوية</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-high p-md rounded-xl border border-outline-variant hover:border-secondary transition-all cursor-pointer group">
+<div class="flex items-center gap-md">
+<div class="bg-secondary-container p-sm rounded-lg group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-secondary-container">groups</span>
+</div>
+<div>
+<h4 class="text-headline-sm font-headline-sm text-primary">متابعة الأساتذة</h4>
+<p class="text-body-sm text-on-surface-variant">الزيارات التربوية والتقارير</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-2 bg-surface-container-high p-md rounded-xl border border-outline-variant hover:border-secondary transition-all cursor-pointer group">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-md">
+<div class="bg-secondary-container p-sm rounded-lg group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-on-secondary-container">analytics</span>
+</div>
+<div>
+<h4 class="text-headline-sm font-headline-sm text-primary">تحليل النتائج</h4>
+<p class="text-body-sm text-on-surface-variant">إحصائيات التقدم الدراسي لجميع المستويات</p>
+</div>
+</div>
+<span class="material-symbols-outlined text-outline">chevron_left</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+
+<footer class="mt-auto py-lg bg-surface-container border-t border-outline-variant">
+<div class="max-w-container-max mx-auto px-lg flex flex-col md:flex-row justify-between items-center gap-md">
+<div class="text-label-sm text-on-surface-variant">
+        © 2024 مديرية التربية لولاية غليزان - المقاطعة 3. جميع الحقوق محفوظة.
+      </div>
+<div class="flex gap-lg">
+<a class="text-label-sm text-primary font-bold hover:underline" href="#">سياسة الخصوصية</a>
+<a class="text-label-sm text-primary font-bold hover:underline" href="#">الدعم الفني</a>
+<a class="text-label-sm text-primary font-bold hover:underline" href="#">تواصل معنا</a>
+</div>
+</div>
+</footer>
+
+<script type="module">
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+  import { getAuth, signInWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
+
+  const firebaseConfig = {
+    apiKey: "AIzaSyBQB_7LiImTcGNlf1qt89423Z9lZXpGmFw",
+    authDomain: "snv483.firebaseapp.com",
+    projectId: "snv483",
+    storageBucket: "snv483.firebasestorage.app",
+    messagingSenderId: "1033606063157",
+    appId: "1:1033606063157:web:1f6c7284e2ce78b4dfd7c",
+    measurementId: "G-BQDP83H6YT"
+  };
+
+  const app = initializeApp(firebaseConfig);
+  const auth = getAuth(app);
+
+  const emailInput = document.getElementById("loginEmail");
+  const passwordInput = document.getElementById("loginPassword");
+  const loginBtn = document.getElementById("loginBtn");
+  const togglePassword = document.getElementById("togglePassword");
+  const form = document.getElementById("loginForm");
+
+  // إظهار/إخفاء كلمة المرور
+  if (togglePassword && passwordInput) {
+    togglePassword.addEventListener("click", () => {
+      const type = passwordInput.getAttribute("type") === "password" ? "text" : "password";
+      passwordInput.setAttribute("type", type);
+      togglePassword.textContent = type === "password" ? "visibility" : "visibility_off";
+    });
+  }
+
+  const handleLogin = async (e) => {
+    e.preventDefault();
+    const email = emailInput.value.trim();
+    const password = passwordInput.value;
+
+    if (!email || !password) {
+      alert("الرجاء إدخال البريد الإلكتروني وكلمة المرور");
+      return;
+    }
+
+    const originalText = loginBtn.innerHTML;
+    loginBtn.disabled = true;
+    loginBtn.innerHTML = '<span>جاري التحقق...</span>';
+
+    try {
+      const userCredential = await signInWithEmailAndPassword(auth, email, password);
+      alert(`مرحباً ${userCredential.user.email}! تم تسجيل الدخول بنجاح.`);
+      // توجيه إلى لوحة التحكم
+      window.location.href = "dashboard.html";
+    } catch (error) {
+      let errorMessage = "فشل تسجيل الدخول: ";
+      switch (error.code) {
+        case 'auth/invalid-credential':
+          errorMessage += "البريد الإلكتروني أو كلمة المرور غير صحيحة.";
+          break;
+        case 'auth/user-not-found':
+          errorMessage += "لا يوجد مستخدم مسجل بهذا البريد.";
+          break;
+        case 'auth/wrong-password':
+          errorMessage += "كلمة المرور غير صحيحة.";
+          break;
+        case 'auth/too-many-requests':
+          errorMessage += "تم تعطيل الحساب مؤقتاً بسبب كثرة المحاولات الفاشلة.";
+          break;
+        default:
+          errorMessage += error.message;
+      }
+      alert(errorMessage);
+    } finally {
+      loginBtn.disabled = false;
+      loginBtn.innerHTML = originalText;
+    }
+  };
+
+  if (loginBtn) loginBtn.addEventListener("click", handleLogin);
+  if (form) form.addEventListener("submit", handleLogin);
+</script>
+</body>
+</html>
